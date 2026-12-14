@@ -3,7 +3,7 @@
   "short_name": "LEGO Inventory",
   "start_url": "./index.html",
   "display": "standalone",
-  "background_color": "#f4f4f5",
-  "theme_color": "#171717",
+  "background_color": "#080f1d",
+  "theme_color": "#0b1527",
   "description": "Inventário pessoal de peças LEGO com reconhecimento Brickognize."
 }

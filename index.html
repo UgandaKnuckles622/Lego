@@ -3,39 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#171717">\n<link rel="manifest" href="./manifest.webmanifest">
+<meta name="theme-color" content="#0b1527">\n<link rel="manifest" href="./manifest.webmanifest">
 <title>LEGO Inventory</title>
 <style>
-:root{--bg:#f4f4f5;--card:#fff;--ink:#18181b;--muted:#71717a;--line:#e4e4e7;--red:#d71920;--green:#15803d}
+:root{color-scheme:dark;--bg:#080f1d;--card:#101c30;--ink:#e8f0ff;--muted:#91a4c2;--line:#233754;--blue:#3b82f6;--blue2:#60a5fa;--green:#15803d}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px system-ui,-apple-system,Segoe UI,sans-serif}
-header{background:#171717;color:white;padding:18px 16px 14px;position:sticky;top:0;z-index:3}
-header .sub{color:#d4d4d8;font-size:12px;margin-top:3px}
-main{max-width:760px;margin:auto;padding:14px 12px 90px}
-.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin:12px 0}
-button,.btn{border:0;border-radius:12px;padding:12px 14px;font-weight:650;font-size:14px;background:#27272a;color:white;cursor:pointer}
-button.secondary{background:white;color:#27272a;border:1px solid var(--line)}
-button.red{background:var(--red)}button.green{background:var(--green)}
-button:disabled{opacity:.45;cursor:not-allowed}
-.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:15px;margin:10px 0}
-h2{font-size:17px;margin:0 0 10px}h3{font-size:14px;margin:0 0 7px}
-p{line-height:1.45;color:var(--muted);margin:7px 0}
-label{display:block;font-size:13px;font-weight:650;margin:10px 0 5px}
-input,select{width:100%;padding:12px;border:1px solid #d4d4d8;border-radius:10px;background:white;font:inherit;color:var(--ink)}
-.row{display:flex;gap:8px;align-items:center}.row>*{flex:1}.row .fit{flex:0 0 auto}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.stat{background:#f4f4f5;border-radius:12px;padding:12px}.stat b{display:block;font-size:22px}.stat span{font-size:11px;color:var(--muted)}
-.item{display:flex;gap:10px;align-items:center;padding:11px 0;border-bottom:1px solid var(--line)}.item:last-child{border:0}
-.thumb{width:54px;height:54px;border-radius:10px;background:#f4f4f5;object-fit:contain;flex:0 0 54px}
-.iteminfo{min-width:0;flex:1}.iteminfo b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.iteminfo small{color:var(--muted)}
-.qty{width:66px!important;padding:8px!important;text-align:center}
-.hidden{display:none!important}.hint{font-size:12px;color:var(--muted)}.status{padding:10px;border-radius:10px;background:#f4f4f5;font-size:13px;margin-top:10px;white-space:pre-wrap}
-.preview{width:100%;max-height:260px;object-fit:contain;border-radius:12px;background:#f4f4f5;margin-top:10px}
-.candidate{border:1px solid var(--line);border-radius:12px;padding:10px;margin:8px 0}.candidate button{width:100%;margin-top:7px}
-footer{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--line);padding:9px 12px calc(9px + env(safe-area-inset-bottom));font-size:11px;color:var(--muted);text-align:center}
-a{color:#2563eb}
+header{background:#0b1527;color:var(--ink);padding:18px 16px 14px;position:sticky;top:0;z-index:3;border-bottom:1px solid var(--line)}header .sub{color:var(--muted);font-size:12px;margin-top:3px}
+main{max-width:760px;margin:auto;padding:14px 12px 90px}.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin:12px 0}
+button,.btn{border:1px solid transparent;border-radius:12px;padding:12px 14px;font-weight:650;font-size:14px;background:var(--blue);color:white;cursor:pointer}button.secondary{background:#14243d;color:var(--ink);border:1px solid var(--line)}button.red{background:var(--blue)}button.green{background:var(--green)}button:disabled{opacity:.45;cursor:not-allowed}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:15px;margin:10px 0}h2{font-size:17px;margin:0 0 10px}h3{font-size:14px;margin:0 0 7px}p{line-height:1.45;color:var(--muted);margin:7px 0}
+label{display:block;font-size:13px;font-weight:650;margin:10px 0 5px}input,select{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;background:#0b1628;font:inherit;color:var(--ink)}
+.row{display:flex;gap:8px;align-items:center}.row>*{flex:1}.row .fit{flex:0 0 auto}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}.stat b{display:block;font-size:22px;color:var(--blue2)}.stat span{font-size:11px;color:var(--muted)}
+.item{display:flex;gap:10px;align-items:center;padding:11px 0;border-bottom:1px solid var(--line)}.item:last-child{border:0}.thumb{width:64px;height:64px;border-radius:10px;background:#0b1628;border:1px solid var(--line);object-fit:contain;flex:0 0 64px;padding:3px}.iteminfo{min-width:0;flex:1}.iteminfo b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.iteminfo small{color:var(--muted);display:block}.qty{width:66px!important;padding:8px!important;text-align:center}
+.hidden{display:none!important}.hint{font-size:12px;color:var(--muted)}.status{padding:10px;border-radius:10px;background:#0b1628;border:1px solid var(--line);font-size:13px;margin-top:10px;white-space:pre-wrap}.preview{width:100%;max-height:260px;object-fit:contain;border-radius:12px;background:#0b1628;border:1px solid var(--line);margin-top:10px}.candidate{border:1px solid var(--line);border-radius:12px;padding:10px;margin:8px 0;background:#0c1729}.candidate button{width:100%;margin-top:7px}.candidate img{width:78px;height:78px;object-fit:contain;float:right;margin:0 0 6px 8px;border-radius:9px;background:#14243d}
+footer{position:fixed;bottom:0;left:0;right:0;background:#0b1527;border-top:1px solid var(--line);padding:9px 12px calc(9px + env(safe-area-inset-bottom));font-size:11px;color:var(--muted);text-align:center}a{color:var(--blue2)}
 </style>
 </head>
 <body>
-<header><div style="font-size:20px;font-weight:800">🧱 LEGO Inventory</div><div class="sub">Seu catálogo pessoal • dados salvos neste aparelho</div></header>
+<header><div style="font-size:20px;font-weight:800">🧱 LEGO Inventory</div><div class="sub">Catálogo pessoal • armazenamento local neste aparelho</div></header>
 <main>
 <div class="stats">
  <div class="stat"><b id="piecesCount">0</b><span>PEÇAS</span></div>
@@ -68,7 +53,7 @@ a{color:#2563eb}
    <div><label>ID da cor (Rebrickable)</label><input id="manualColor" type="number" placeholder="Ex.: 4"></div>
    <div><label>Quantidade</label><input id="manualQty" type="number" min="1" value="1"></div>
   </div>
-  <button class="green" style="width:100%;margin-top:12px" onclick="addManual()">Adicionar ao inventário</button>
+  <label for="manualPhoto">Foto da peça (opcional)</label><input id="manualPhoto" type="file" accept="image/*" capture="environment">\n  <button class="green" style="width:100%;margin-top:12px" onclick="addManual()">Adicionar ao inventário</button>
   <p class="hint">A cor precisa usar o ID numérico do Rebrickable. Consulte a tabela de cores no site do Rebrickable.</p>
  </div>
 </section>
@@ -104,7 +89,7 @@ a{color:#2563eb}
  </div>
 </section>
 </main>
-<footer>Versão 1.0 • Inventário armazenado localmente • Fotos enviadas ao Brickognize somente ao reconhecer</footer>
+<footer>Versão 1.1 • Tema escuro azul • Inventário e fotos armazenados localmente</footer>
 <script>
 const DB_NAME='lego_inventory_db_v1', STORE='parts';
 let db, selectedFile=null, lastCandidates=[];
@@ -137,20 +122,22 @@ function normalizeCandidates(d){
 }
 function showCandidates(arr){
  const root=document.getElementById('candidates');root.innerHTML='<h3 style="margin-top:14px">Possíveis identificações</h3>';
- arr.forEach((c,i)=>{const el=document.createElement('div');el.className='candidate';const score=c.score==null?'':` • confiança ${(Number(c.score)*100).toFixed(1)}%`;el.innerHTML=`<b></b><div class="hint"></div><label>Cor (ID Rebrickable)</label><input type="number" min="0" placeholder="Informe o ID da cor" id="candColor${i}"><label>Quantidade</label><input type="number" min="1" value="1" id="candQty${i}"><button class="green">Confirmar e adicionar</button>`;el.querySelector('b').textContent=c.name||('Peça '+c.part_num);el.querySelector('.hint').textContent='Código sugerido: '+c.part_num+score;el.querySelector('button').onclick=()=>confirmCandidate(c,i);root.appendChild(el)})
+ arr.forEach((c,i)=>{const el=document.createElement('div');el.className='candidate';const score=c.score==null?'':` • confiança ${(Number(c.score)*100).toFixed(1)}%`;el.innerHTML=`<img class="candidateImage hidden" alt="Imagem de referência"><b></b><div class="hint"></div><label>Cor (ID Rebrickable)</label><input type="number" min="0" placeholder="Informe o ID da cor" id="candColor${i}"><label>Quantidade</label><input type="number" min="1" value="1" id="candQty${i}"><button class="green">Confirmar e adicionar</button>`;el.querySelector('b').textContent=c.name||('Peça '+c.part_num);el.querySelector('.hint').textContent='Código sugerido: '+c.part_num+score;if(c.image){const im=el.querySelector('img');im.src=c.image;im.classList.remove('hidden')}el.querySelector('button').onclick=()=>confirmCandidate(c,i);root.appendChild(el)})
 }
-async function confirmCandidate(c,i){const color=document.getElementById('candColor'+i).value,qty=Number(document.getElementById('candQty'+i).value);if(color===''||!Number.isInteger(Number(color))||!Number.isInteger(qty)||qty<1){alert('Informe um ID de cor válido e uma quantidade inteira.');return}await addPart(c.part_num,Number(color),qty,c.name);setStatus('Peça adicionada ao inventário.');document.getElementById('candidates').innerHTML='';document.getElementById('photo').value='';document.getElementById('preview').classList.add('hidden');selectedFile=null;document.getElementById('recognize').disabled=true}
-async function addPart(part,color,qty,name=''){const key=String(part)+'|'+String(color);const old=(await getPart(key));await putPart({key,part_num:String(part),color_id:Number(color),quantity:(old?.quantity||0)+qty,name:name||old?.name||'',updated:new Date().toISOString()});updateStats()}
+async function confirmCandidate(c,i){const color=document.getElementById('candColor'+i).value,qty=Number(document.getElementById('candQty'+i).value);if(color===''||!Number.isInteger(Number(color))||!Number.isInteger(qty)||qty<1){alert('Informe um ID de cor válido e uma quantidade inteira.');return}await addPart(c.part_num,Number(color),qty,c.name,selectedFile?await compressImage(selectedFile):null);setStatus('Peça adicionada ao inventário.');document.getElementById('candidates').innerHTML='';document.getElementById('photo').value='';document.getElementById('preview').classList.add('hidden');selectedFile=null;document.getElementById('recognize').disabled=true}
+async function addPart(part,color,qty,name='',imageBlob=null){const key=String(part)+'|'+String(color);const old=(await getPart(key));await putPart({key,part_num:String(part),color_id:Number(color),quantity:(old?.quantity||0)+qty,name:name||old?.name||'',imageBlob:imageBlob||old?.imageBlob||null,updated:new Date().toISOString()});updateStats()}
 function getPart(key){return new Promise((resolve,reject)=>{const r=db.transaction(STORE).objectStore(STORE).get(key);r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error)})}
-async function addManual(){const p=document.getElementById('manualPart').value.trim(),c=document.getElementById('manualColor').value,q=Number(document.getElementById('manualQty').value),n=document.getElementById('manualName').value.trim();if(!p||c===''||!Number.isInteger(Number(c))||!Number.isInteger(q)||q<1){alert('Preencha código da peça, ID da cor e quantidade.');return}await addPart(p,Number(c),q,n);document.getElementById('manualPart').value='';document.getElementById('manualName').value='';document.getElementById('manualQty').value='1';alert('Adicionado!')}
-async function renderInventory(){const items=await allParts(),q=(document.getElementById('filter').value||'').toLowerCase(),root=document.getElementById('inventoryList');root.innerHTML='';const filtered=items.filter(x=>(x.part_num+' '+x.name+' '+x.color_id).toLowerCase().includes(q)).sort((a,b)=>a.part_num.localeCompare(b.part_num));if(!filtered.length){root.textContent='Nenhuma peça cadastrada.';return}filtered.forEach(x=>{const d=document.createElement('div');d.className='item';const info=document.createElement('div');info.className='iteminfo';const b=document.createElement('b');b.textContent=x.name||('Peça '+x.part_num);const sm=document.createElement('small');sm.textContent='Código '+x.part_num+' • Cor ID '+x.color_id;info.append(b,sm);const inp=document.createElement('input');inp.className='qty';inp.type='number';inp.min='0';inp.value=x.quantity;inp.title='Quantidade';inp.onchange=async()=>{const v=Number(inp.value);if(!Number.isInteger(v)||v<0){alert('Quantidade inválida');renderInventory();return}if(v===0)await removePart(x.key);else{ x.quantity=v;await putPart(x)}updateStats()};const del=document.createElement('button');del.className='secondary fit';del.textContent='✕';del.onclick=()=>removePart(x.key);d.append(info,inp,del);root.appendChild(d)})}
+async function addManual(){const p=document.getElementById('manualPart').value.trim(),c=document.getElementById('manualColor').value,q=Number(document.getElementById('manualQty').value),n=document.getElementById('manualName').value.trim();if(!p||c===''||!Number.isInteger(Number(c))||!Number.isInteger(q)||q<1){alert('Preencha código da peça, ID da cor e quantidade.');return}const mf=document.getElementById('manualPhoto').files[0];await addPart(p,Number(c),q,n,mf?await compressImage(mf):null);document.getElementById('manualPhoto').value='';document.getElementById('manualPart').value='';document.getElementById('manualName').value='';document.getElementById('manualQty').value='1';alert('Adicionado!')}
+async function renderInventory(){const items=await allParts(),q=(document.getElementById('filter').value||'').toLowerCase(),root=document.getElementById('inventoryList');root.innerHTML='';const filtered=items.filter(x=>(x.part_num+' '+x.name+' '+x.color_id).toLowerCase().includes(q)).sort((a,b)=>a.part_num.localeCompare(b.part_num));if(!filtered.length){root.textContent='Nenhuma peça cadastrada.';return}filtered.forEach(x=>{const d=document.createElement('div');d.className='item';const img=document.createElement('img');img.className='thumb';img.alt='Foto da peça '+x.part_num;if(x.imageBlob){img.src=URL.createObjectURL(x.imageBlob);img.onload=()=>URL.revokeObjectURL(img.src)}else{img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="12" fill="#14243d"/><path d="M25 40h50v34H25zM31 29h12v11H31zm26 0h12v11H57z" fill="none" stroke="#60a5fa" stroke-width="4" stroke-linejoin="round"/><text x="50" y="91" text-anchor="middle" font-size="9" fill="#91a4c2">SEM FOTO</text></svg>')}const info=document.createElement('div');info.className='iteminfo';const b=document.createElement('b');b.textContent=x.name||('Peça '+x.part_num);const sm=document.createElement('small');sm.textContent='Código '+x.part_num+' • Cor ID '+x.color_id;info.append(b,sm);const inp=document.createElement('input');inp.className='qty';inp.type='number';inp.min='0';inp.value=x.quantity;inp.title='Quantidade';inp.onchange=async()=>{const v=Number(inp.value);if(!Number.isInteger(v)||v<0){alert('Quantidade inválida');renderInventory();return}if(v===0)await removePart(x.key);else{x.quantity=v;await putPart(x)}updateStats()};const del=document.createElement('button');del.className='secondary fit';del.textContent='✕';del.title='Remover';del.onclick=()=>removePart(x.key);d.append(img,info,inp,del);root.appendChild(d)})}
 async function removePart(key){const r=db.transaction(STORE,'readwrite').objectStore(STORE).delete(key);r.onsuccess=()=>{renderInventory();updateStats()}}
 async function updateStats(){if(!db)return;const a=await allParts();document.getElementById('piecesCount').textContent=a.reduce((s,x)=>s+x.quantity,0);document.getElementById('typesCount').textContent=a.length;document.getElementById('colorsCount').textContent=new Set(a.map(x=>x.color_id)).size}
 function download(name,content,type){const blob=new Blob([content],{type}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
 async function exportCSV(){const a=await allParts();if(!a.length){alert('Seu inventário está vazio.');return}const lines=['part_num,color_id,quantity',...a.map(x=>[csv(x.part_num),x.color_id,x.quantity].join(','))];download('lego_inventory_rebrickable.csv','\ufeff'+lines.join('\r\n'),'text/csv;charset=utf-8')}
 function csv(v){return '"'+String(v).replace(/"/g,'""')+'"'}
-async function backupJSON(){const a=await allParts();download('lego_inventory_backup.json',JSON.stringify({app:'LEGO Inventory',version:1,exported:new Date().toISOString(),parts:a},null,2),'application/json')}
-async function restoreJSON(){const f=document.getElementById('restoreFile').files[0];if(!f){alert('Selecione um arquivo JSON.');return}try{const d=JSON.parse(await f.text());if(!Array.isArray(d.parts))throw Error('Formato inválido');for(const x of d.parts){if(x.part_num==null||x.color_id==null||!Number.isFinite(Number(x.quantity)))continue;await addPart(x.part_num,Number(x.color_id),Number(x.quantity),x.name||'')}alert('Backup importado.');updateStats()}catch(e){alert('Não foi possível restaurar: '+e.message)}}
+function blobToDataURL(blob){return new Promise((resolve,reject)=>{const r=new FileReader();r.onload=()=>resolve(r.result);r.onerror=()=>reject(r.error);r.readAsDataURL(blob)})}
+function dataURLToBlob(data){const [head,body]=data.split(',');const mime=(head.match(/:(.*?);/)||[])[1]||'image/jpeg';const bin=atob(body);const bytes=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);return new Blob([bytes],{type:mime})}
+async function backupJSON(){const a=await allParts();const parts=await Promise.all(a.map(async x=>({...x,imageBlob:x.imageBlob?await blobToDataURL(x.imageBlob):null})));download('lego_inventory_backup.json',JSON.stringify({app:'LEGO Inventory',version:1,exported:new Date().toISOString(),parts},null,2),'application/json')}
+async function restoreJSON(){const f=document.getElementById('restoreFile').files[0];if(!f){alert('Selecione um arquivo JSON.');return}try{const d=JSON.parse(await f.text());if(!Array.isArray(d.parts))throw Error('Formato inválido');for(const x of d.parts){if(x.part_num==null||x.color_id==null||!Number.isFinite(Number(x.quantity)))continue;await addPart(x.part_num,Number(x.color_id),Number(x.quantity),x.name||'',typeof x.imageBlob==='string'&&x.imageBlob.startsWith('data:')?dataURLToBlob(x.imageBlob):null)}alert('Backup importado.');updateStats()}catch(e){alert('Não foi possível restaurar: '+e.message)}}
 async function clearInventory(){if(!confirm('Tem certeza? Isso apagará todas as peças salvas neste aparelho. Faça um backup antes.'))return;await deleteAll();renderInventory();updateStats()}
 if('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('./sw.js').catch(()=>{});
 openDB().then(updateStats).catch(e=>alert('Erro ao abrir o banco local: '+e.message));
